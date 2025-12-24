@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "start": "cross-env DOTENV_CONFIG_PATH=.env.development nodemon index.js",
+    "build": "cross-env DOTENV_CONFIG_PATH=.env.production node index.js",
+    "deploy": "cross-env DOTENV_CONFIG_PATH=.env.domain node index.js"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "nodemon": "^3.1.11"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
